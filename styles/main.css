@@ -1,0 +1,240 @@
+/* =====================
+   BASE RESET & TYPO
+===================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+    background-color: #f8fafc;
+    color: #1f2937;
+}
+
+a {
+    color: #1e40af;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.skip-link {
+    position: absolute;
+    left: -999px;
+    top: auto;
+    background: #1e40af;
+    color: white;
+    padding: 0.5rem;
+}
+
+.skip-link:focus {
+    left: 0;
+}
+
+/* =====================
+   HEADER
+===================== */
+header {
+    background-color: #3b82f6;
+    color: white;
+    padding: 1rem;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.subtitle {
+    width: 100%;
+    font-size: 0.9rem;
+    margin-top: 4px;
+}
+
+#theme-toggle {
+    background: transparent;
+    border: none;
+    font-size: 1.3rem;
+    cursor: pointer;
+}
+
+/* =====================
+   MAIN & SECTIONS
+===================== */
+main {
+    padding: 1rem;
+}
+
+section {
+    margin-bottom: 2rem;
+}
+
+h2, h3 {
+    margin-bottom: 0.5rem;
+}
+
+/* =====================
+   TABLE
+===================== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+    background: white;
+    border: 1px solid #e5e7eb;
+}
+
+th, td {
+    padding: 0.5rem;
+    text-align: left;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+th[data-sort] {
+    cursor: pointer;
+}
+
+mark {
+    background-color: #fde68a;
+}
+
+/* =====================
+   FORM
+===================== */
+form {
+    display: grid;
+    gap: 0.5rem;
+}
+
+input, button {
+    padding: 0.5rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 4px;
+}
+
+button {
+    background-color: #3b82f6;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #2563eb;
+}
+
+/* =====================
+   CAP & TREND
+===================== */
+.cap-container {
+    margin-top: 1rem;
+}
+
+.trend-container {
+    margin-top: 2rem;
+}
+
+.trend-chart {
+    display: flex;
+    align-items: flex-end;
+    gap: 8px;
+    height: 150px;
+    margin-top: 1rem;
+}
+
+.trend-bar {
+    flex: 1;
+    background-color: #1e3a8a;
+    border-radius: 4px 4px 0 0;
+    transition: height 0.3s ease;
+    position: relative;
+}
+
+.trend-bar span {
+    position: absolute;
+    bottom: 100%;
+    font-size: 0.7rem;
+    text-align: center;
+    width: 100%;
+}
+tr {
+    transition: all 0.3s ease;
+}
+
+
+/* =====================
+   IMPORT / EXPORT
+===================== */
+.import-export {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+/* =====================
+   FOOTER
+===================== */
+footer {
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.8rem;
+    border-top: 1px solid #e5e7eb;
+}
+
+/* =====================
+   DARK MODE
+===================== */
+body.dark {
+    background-color: #111827;
+    color: #f3f4f6;
+}
+
+body.dark header {
+    background-color: #0f172a;
+}
+
+body.dark table {
+    background-color: #1f2937;
+}
+
+body.dark th {
+    background-color: #374151;
+}
+
+body.dark td {
+    border-color: #374151;
+}
+
+body.dark input,
+body.dark select,
+body.dark button {
+    background-color: #1f2937;
+    color: #f3f4f6;
+    border: 1px solid #374151;
+}
+
+/* =====================
+   RESPONSIVE
+===================== */
+@media(max-width: 768px) {
+    .header-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .subtitle {
+        margin-bottom: 0.5rem;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+    }
+}
+
